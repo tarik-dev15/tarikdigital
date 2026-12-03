@@ -1,12 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-    <url>
-        <loc>https://tariktech.netlify.app/</loc>
-        <lastmod>2026-08-07</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>1.0</priority>
-    </url>
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+<url><loc>https://tariktech.netlify.app/</loc><lastmod>2026-11-30</lastmod><image:image><image:loc>https://tariktech.netlify.app/images/thawenza-cover.webp</image:loc><image:title>Restaurant Thawenza</image:title></image:image><image:image><image:loc>https://tariktech.netlify.app/images/akfadou-site.webp</image:loc><image:title>Maquette du site du restaurant Akfadou</image:title></image:image></url>
+<url><loc>https://tariktech.netlify.app/creation-site-web/</loc><lastmod>2026-11-30</lastmod></url>
+<url><loc>https://tariktech.netlify.app/community-management/</loc><lastmod>2026-11-30</lastmod></url>
+<url><loc>https://tariktech.netlify.app/seo-local/</loc><lastmod>2026-11-30</lastmod></url>
+<url><loc>https://tariktech.netlify.app/etude-de-cas-thawenza/</loc><lastmod>2026-11-30</lastmod><image:image><image:loc>https://tariktech.netlify.app/images/thawenza-stats-interactions.webp</image:loc><image:title>Statistiques du Reel Thawenza : 27 876 interactions</image:title></image:image><video:video><video:thumbnail_loc>https://tariktech.netlify.app/images/thawenza-video-poster.webp</video:thumbnail_loc><video:title>Reel du restaurant Thawenza : 1,1 M de vues</video:title><video:description>Reel publicitaire du restaurant traditionnel Thawenza à Tizi Ouzou, réalisé par TarikTech : plus d’un million de vues.</video:description><video:content_loc>https://tariktech.netlify.app/images/thawenza-video.mp4</video:content_loc></video:video></url>
 </urlset>

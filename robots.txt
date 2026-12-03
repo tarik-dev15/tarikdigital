@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /success.html
 
 Sitemap: https://tariktech.netlify.app/sitemap.xml
