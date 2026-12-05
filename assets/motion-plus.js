@@ -149,4 +149,19 @@
     up();
     setInterval(up, 15000);
   }
+  /* Diagnostic : ouvrir le site avec ?debug à la fin de l'adresse */
+  if (/[?&]debug/.test(location.search)) {
+    const b = d.createElement('div');
+    b.style.cssText = 'position:fixed;left:8px;bottom:8px;z-index:99999;max-width:92vw;padding:8px 10px;border-radius:8px;background:#000c;color:#fff;font:12px/1.4 monospace;white-space:pre-wrap;pointer-events:none';
+    d.body.append(b);
+    const show = () => {
+      const hs = getComputedStyle(hero || root);
+      b.textContent = `motion-plus OK | live:${live} calm:${calm} scrub:${!!scrub} timeline:${CSS.supports('animation-timeline: view()')}\n` +
+        `dx:${hs.getPropertyValue('--hero-dx') || '-'} s:${hs.getPropertyValue('--hero-s') || '-'}\n` +
+        `scroll:${Math.round(scrollY)} largeur:${innerWidth}\n${navigator.userAgent.slice(-70)}`;
+    };
+    show();
+    addEventListener('scroll', show, { passive: true });
+    setInterval(show, 1000);
+  }
 })();
