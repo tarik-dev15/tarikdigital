@@ -1,0 +1,40 @@
+/* TarikTech - motion-plus.css : point violet 100 % CSS/JS (sans image) + effets */
+:root{--tt-violet:var(--color-3,#6c3cff)}
+
+/* Le grand point du hero : cercle violet plein, plus de photo */
+#hero .hero__img{display:none}
+#hero .hero__aperture{background:var(--tt-violet)}
+#hero .hero__stage::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--tt-violet);opacity:0;pointer-events:none;animation:tt-ring 3.4s cubic-bezier(.2,.6,.2,1) 1.8s infinite}
+html.tt-scrolled #hero .hero__stage::after{animation:none;opacity:0}
+@keyframes tt-ring{0%{transform:scale(1);opacity:.55}100%{transform:scale(1.4);opacity:0}}
+
+/* Le point du pied de page : cercle violet plein, sans image */
+#footer .footer__aperture img,#footer .footer__img{display:none}
+#footer .footer__aperture{background:var(--tt-violet)}
+
+/* Petits points : pulsation du logo, apparition en ressort */
+.nav__brand .m-dot{animation:tt-pulse 2.8s ease-in-out infinite}
+@keyframes tt-pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.35)}}
+html.tt-pop .m-dot:not(.tt-in){opacity:0}
+
+/* Barre de progression et point qui suit la souris */
+.tt-bar{position:fixed;left:0;top:0;right:0;height:3px;background:var(--tt-violet);transform-origin:0 50%;transform:scaleX(0);z-index:9998;pointer-events:none}
+.tt-cur{position:fixed;left:0;top:0;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:var(--tt-violet);pointer-events:none;z-index:9999;opacity:0;transition:opacity .25s,width .3s,height .3s,margin .3s}
+.tt-cur.is-on{opacity:.9}
+.tt-cur.is-link{width:44px;height:44px;margin:-22px 0 0 -22px;opacity:.28}
+
+/* Préchargement (1re visite de la session) */
+.tt-pl{position:fixed;inset:0;z-index:10000;display:grid;place-items:center;background:#0d0c11;color:#fff;transition:transform .85s cubic-bezier(.76,0,.24,1);animation:tt-pl-fail .01s 4.5s forwards}
+.tt-pl.is-out{transform:translateY(-100%)}
+.tt-pl__w{display:inline-flex;align-items:baseline;font:700 clamp(56px,14vw,160px)/.9 Gabarito,system-ui,sans-serif;letter-spacing:-.05em}
+.tt-pl__w i{width:.19em;height:.19em;margin-left:.04em;border-radius:50%;background:var(--tt-violet);animation:tt-drop 1s cubic-bezier(.3,1.3,.5,1) .15s backwards}
+.tt-pl__n{position:absolute;left:clamp(16px,4vw,48px);bottom:clamp(16px,4vw,40px);font:600 clamp(28px,6vw,64px)/1 Gabarito,system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.tt-pl__n::after{content:"%"}
+html.tt-skip .tt-pl{display:none}
+@keyframes tt-drop{from{transform:translateY(-320%) scale(0)}}
+@keyframes tt-pl-fail{to{visibility:hidden;opacity:0}}
+
+@media (prefers-reduced-motion:reduce){
+  .nav__brand .m-dot,#hero .hero__stage::after{animation:none}
+  .tt-cur,.tt-bar,.tt-pl{display:none}
+}
